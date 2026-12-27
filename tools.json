@@ -1,0 +1,190 @@
+[
+ {
+  "name": "Chunks from corpus",
+  "unit": "chunks",
+  "fields": [
+   {
+    "label": "Documents",
+    "default": 1200.0
+   },
+   {
+    "label": "Words per doc",
+    "default": 900.0
+   },
+   {
+    "label": "Chunk words",
+    "default": 400.0
+   }
+  ],
+  "expr": "a*b/c"
+ },
+ {
+  "name": "Embedding cost",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Total tokens (millions)",
+    "default": 25.0
+   },
+   {
+    "label": "Price per 1M (\u20ac)",
+    "default": 0.1
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Vector index size",
+  "unit": "GB",
+  "fields": [
+   {
+    "label": "Vectors",
+    "default": 27000.0
+   },
+   {
+    "label": "Dimensions",
+    "default": 1536.0
+   },
+   {
+    "label": "Bytes per value",
+    "default": 4.0
+   }
+  ],
+  "expr": "a*b*c/1000000000"
+ },
+ {
+  "name": "Retrieval context tokens",
+  "unit": "tokens",
+  "fields": [
+   {
+    "label": "Chunks retrieved",
+    "default": 6.0
+   },
+   {
+    "label": "Tokens per chunk",
+    "default": 550.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Overlap waste",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Overlap words",
+    "default": 60.0
+   },
+   {
+    "label": "Chunk words",
+    "default": 400.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Recall at k",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Relevant found",
+    "default": 17.0
+   },
+   {
+    "label": "Relevant total",
+    "default": 20.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Answer cost with context",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Context tokens",
+    "default": 3300.0
+   },
+   {
+    "label": "Price per 1M (\u20ac)",
+    "default": 3.0
+   }
+  ],
+  "expr": "a/1000000*b"
+ },
+ {
+  "name": "Reindex time",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Documents",
+    "default": 1200.0
+   },
+   {
+    "label": "Docs per minute",
+    "default": 40.0
+   }
+  ],
+  "expr": "a/b/60"
+ },
+ {
+  "name": "Storage per document",
+  "unit": "KB",
+  "fields": [
+   {
+    "label": "Index GB",
+    "default": 0.17
+   },
+   {
+    "label": "Documents",
+    "default": 1200.0
+   }
+  ],
+  "expr": "a*1000000/b"
+ },
+ {
+  "name": "Freshness lag",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Update interval (h)",
+    "default": 24.0
+   },
+   {
+    "label": "Index build (h)",
+    "default": 0.5
+   }
+  ],
+  "expr": "a+b"
+ },
+ {
+  "name": "Citation coverage",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Cited claims",
+    "default": 42.0
+   },
+   {
+    "label": "Total claims",
+    "default": 50.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Hybrid search gain",
+  "unit": "points",
+  "fields": [
+   {
+    "label": "Hybrid score",
+    "default": 88.0
+   },
+   {
+    "label": "Vector-only score",
+    "default": 79.0
+   }
+  ],
+  "expr": "a-b"
+ }
+]
